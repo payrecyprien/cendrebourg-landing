@@ -284,6 +284,71 @@
       transform: translateX(4px);
     }
 
+    /* ─── PIPELINE SECTION ─── */
+    .pipeline-section {
+      padding: 60px 24px 40px;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .pipeline-title {
+      font-family: "Cinzel", serif;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: var(--gold-dim);
+      margin-bottom: 28px;
+    }
+
+    .pipeline-flow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .pipeline-step {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      padding: 16px 24px;
+      background: var(--bg-card);
+      border: 1px solid rgba(212, 168, 86, 0.08);
+      border-radius: 12px;
+      min-width: 140px;
+    }
+
+    .pipeline-emoji { font-size: 28px; }
+
+    .pipeline-label {
+      font-family: "Cinzel", serif;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-bright);
+    }
+
+    .pipeline-action {
+      font-size: 12px;
+      color: var(--text-dim);
+      font-style: italic;
+    }
+
+    .pipeline-arrow {
+      font-size: 24px;
+      color: var(--gold-dim);
+      font-weight: 300;
+    }
+
+    .pipeline-sub {
+      margin-top: 20px;
+      font-size: 13px;
+      color: var(--text-dim);
+      font-style: italic;
+    }
+
     /* ─── TECH SECTION ─── */
     .tech-section {
       padding: 80px 24px;
@@ -423,7 +488,7 @@
     <div class="hero-icon">🏰</div>
     <h1 class="hero-title">Les Chroniques de <span class="gold">Cendrebourg</span></h1>
     <p class="hero-subtitle">
-      Deux outils explorant l'IA générative appliquée au gameplay, dans un univers médiéval-fantasy partagé. Dialogue avec des PNJs, forgez des quêtes, et découvrez les mystères de Cendrebourg.
+      Trois outils interconnectés explorant l'IA générative appliquée au gameplay, dans un univers médiéval-fantasy partagé. Générez une quête, peuplez-la de créatures, puis discutez-en à la taverne — un pipeline IA complet.
     </p>
     <div class="hero-divider"></div>
 
@@ -486,6 +551,31 @@
         </div>
       </a>
     </div>
+  </section>
+
+  <!-- PIPELINE -->
+  <section class="pipeline-section">
+    <div class="pipeline-title">Pipeline interconnecté</div>
+    <div class="pipeline-flow">
+      <div class="pipeline-step">
+        <span class="pipeline-emoji">🗺️</span>
+        <span class="pipeline-label">Forge</span>
+        <span class="pipeline-action">Génère une quête</span>
+      </div>
+      <div class="pipeline-arrow">→</div>
+      <div class="pipeline-step">
+        <span class="pipeline-emoji">📖</span>
+        <span class="pipeline-label">Bestiaire</span>
+        <span class="pipeline-action">Peuple de créatures</span>
+      </div>
+      <div class="pipeline-arrow">→</div>
+      <div class="pipeline-step">
+        <span class="pipeline-emoji">⚔️</span>
+        <span class="pipeline-label">Griffon Noir</span>
+        <span class="pipeline-action">PNJs réagissent</span>
+      </div>
+    </div>
+    <div class="pipeline-sub">Les données circulent entre les projets via URL — sans backend partagé</div>
   </section>
 
   <!-- COMPARISON -->
